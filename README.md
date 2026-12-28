@@ -14,6 +14,7 @@ Next-gen, non-destructive add-ons & real-time workflows built natively for **Ble
 | :--- | :--- | :--- | :--- |
 | **[ToonForge Lite](https://github.com/PolyForgeWorks/ToonForge-Lite)** | 1-Click Japanese Cel Anime & Ghibli Painterly Shader + Shadow-Free Outlines (preserves linked textures & alpha!) | [Download v1.0.1](https://github.com/PolyForgeWorks/ToonForge-Lite/releases/latest) | [ToonForge Pro — $14.25](https://polyforgeworks.gumroad.com/l/toonforge-pro/LITE2PRO25) |
 | **[GoboCraft Lite](https://github.com/PolyForgeWorks/GoboCraft-Lite)** | 1-Click Infinite-Resolution Procedural Animated Light Gobos (Noir Blinds + Swaying Forest Leaves, EEVEE & Cycles) | [Download v1.0.0](https://github.com/PolyForgeWorks/GoboCraft-Lite/releases/latest) | [GoboCraft Pro — $14.25](https://polyforgeworks.gumroad.com/l/gobocraft-pro/GOBO25) |
+| **[CineLook 5 Lite](https://github.com/PolyForgeWorks/CineLook-5-Lite)** | 1-Click Real-Time Viewport Compositor Film Grading (Kodak 2383 + Anamorphic Sci-Fi Flare, 35mm Grain & Halation) | [Download v1.0.0](https://github.com/PolyForgeWorks/CineLook-5-Lite/releases/latest) | [CineLook 5 Pro — $14.25](https://polyforgeworks.gumroad.com/l/rhbkbk/CINE25) |
 | **[MeshShip Lite](https://github.com/PolyForgeWorks/MeshShip-Lite)** | 1-Click Game Asset Pre-Flight Checker & Export Sanitizer for UE5, Unity & Godot 4 | [Download v1.0.0](https://github.com/PolyForgeWorks/MeshShip-Lite/releases/latest) | [MeshShip Pro — $9](https://polyforgeworks.gumroad.com/l/meshship-pro) |
 
 ---
@@ -21,12 +22,9 @@ Next-gen, non-destructive add-ons & real-time workflows built natively for **Ble
 ### Visual Previews
 
 <p align="center">
-  <a href="https://github.com/PolyForgeWorks/ToonForge-Lite">
-    <img src="assets/toonforge_cover.png" alt="ToonForge Lite — Free Anime & Ghibli Cel Shader for Blender 5.3" width="48%" />
-  </a>
-  <a href="https://github.com/PolyForgeWorks/GoboCraft-Lite">
-    <img src="assets/gobocraft_cover.png" alt="GoboCraft Lite — Free Procedural Animated Light Gobos for Blender 5.3" width="48%" />
-  </a>
+  <a href="https://github.com/PolyForgeWorks/ToonForge-Lite"><img src="assets/toonforge_cover.png" width="32%" /></a>
+  <a href="https://github.com/PolyForgeWorks/GoboCraft-Lite"><img src="assets/gobocraft_cover.png" width="32%" /></a>
+  <a href="https://github.com/PolyForgeWorks/CineLook-5-Lite"><img src="assets/cinelook_cover.png" width="32%" /></a>
 </p>
 
 ---
