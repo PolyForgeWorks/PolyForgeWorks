@@ -32,3 +32,5 @@ Next-gen, non-destructive add-ons & real-time workflows built natively for **Ble
 ### Custom Blender Python Development & Studio Pipelines
 Need a bespoke exporter, batch automation tool, shader/compositor pipeline, or **Blender 3.x/4.x → 5.3 add-on migration**?
 - Direct Inquiry: **codesummer369@gmail.com**
+
+| **[Verdant Lite](https://github.com/PolyForgeWorks/Verdant-Lite)** | 3D Surface-Crawling Ivy & Forest Moss (Live Growth & Wind) | Blender 4.2 – 5.3+ | [Free Download](https://github.com/PolyForgeWorks/Verdant-Lite/releases) |
