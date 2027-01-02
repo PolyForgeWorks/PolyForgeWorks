@@ -1,33 +1,25 @@
-# PolyForgeWorks
+# PolyForgeWorks — Native Extensions for Blender 4.2 – 5.3+
 
-**Native, zero-bloat procedural extensions for Blender 4.2 – 5.3+ (EEVEE Next & Cycles).**
+Lightweight, procedural Blender 4.2 – 5.3+ extensions built for real-world EEVEE Next & Cycles workflows — zero gigabyte texture packs, zero subscriptions. Every flagship ships with a genuinely usable **free GPL-3.0 Lite edition** right here on GitHub.
 
-[Interactive Before/After Showcase](https://polyforgeworks.github.io) • [YouTube Tutorials](https://www.youtube.com/@PolyForgeWorks) • [Gumroad Store](https://polyforgeworks.gumroad.com) • [itch.io](https://polyforgeworks.itch.io)
+**[Live Interactive Before/After Showcase & Free Blender 5.3 Web Tools -> polyforgeworks.github.io](https://polyforgeworks.github.io/)**
 
----
+## All 6 Flagship Extensions (Now Unified at `v2.0.0`!)
 
-## Flagship Blender Extensions (6 / 20 Roadmap — Free GPL-3.0 Lite + Pro)
+| Extension | What It Does (`v2.0.0`) | Free Lite (GPL-3.0) | Pro Upgrade (25% OFF) |
+| :--- | :--- | :--- | :--- |
+| **[ToonForge v2.0](https://github.com/PolyForgeWorks/ToonForge-Lite)** | Light-Hue Anime & Ghibli NPR Shader, Smart Emissive Protection, Smooth Anime Cel-Glass & Face Normal Fix | [Download v2.0.0](https://github.com/PolyForgeWorks/ToonForge-Lite/releases/latest) | [Pro v2.0 — $14.25 (`LITE2PRO25`)](https://polyforgeworks.gumroad.com/l/toonforge-pro/LITE2PRO25) |
+| **[Patina v2.0](https://github.com/PolyForgeWorks/Patina-Lite)** | Multi-Ring Bevel Edge Wear, Paint-Chip Primer Rim, Inter-Part AO Grime & 4K PBR Texture Baker | [Download v2.0.0](https://github.com/PolyForgeWorks/Patina-Lite/releases/latest) | [Pro v2.0 — $14.25 (`PATINA25`)](https://polyforgeworks.gumroad.com/l/patina-pro/PATINA25) |
+| **[Verdant v2.0](https://github.com/PolyForgeWorks/Verdant-Lite)** | 1-Click Edit-Mode Edge-Loop Vine Curtains, Multi-Mesh BVH Crawling, Auto-Fit Scale & 10 Live Species | [Download v2.0.0](https://github.com/PolyForgeWorks/Verdant-Lite/releases/latest) | [Pro v2.0 — $14.25 (`VERDANT25`)](https://polyforgeworks.gumroad.com/l/verdant-pro/VERDANT25) |
+| **[DecalForge v2.0](https://github.com/PolyForgeWorks/DecalForge-Lite)** | Live 3D GPU Curved Decal Stamper, Symmetry Mirror, Edge-Loop Rivet Arrays & Custom PNG Stencils | [Download v2.0.0](https://github.com/PolyForgeWorks/DecalForge-Lite/releases/latest) | [Pro v2.0 — $14.25 (`DECAL25`)](https://polyforgeworks.gumroad.com/l/decalforge-pro/DECAL25) |
+| **[GoboCraft v2.0](https://github.com/PolyForgeWorks/GoboCraft-Lite)** | Multi-Rig Animated Light Gobos, 3D Aim-Target Empty, Physical Kelvin & Full-Color PNG/MP4 Projection | [Download v2.0.0](https://github.com/PolyForgeWorks/GoboCraft-Lite/releases/latest) | [Pro v2.0 — $14.25 (`GOBO25`)](https://polyforgeworks.gumroad.com/l/gobocraft-pro/GOBO25) |
+| **[CineLook 5 v2.0](https://github.com/PolyForgeWorks/CineLook-5-Lite)** | Real-Time GPU Film Grading, Calibrated AgX False Color Meter, Zebras, Split-Wipe & `.cube` 3D LUT Export | [Download v2.0.0](https://github.com/PolyForgeWorks/CineLook-5-Lite/releases/latest) | [Pro v2.0 — $14.25 (`CINELOOK25`)](https://polyforgeworks.gumroad.com/l/cinelook-5-pro/CINELOOK25) |
 
-| Extension | What It Does | Free Open-Source Lite | Pro Upgrade (25% OFF) |
-|---|---|---|---|
-| **[Patina Lite](https://github.com/PolyForgeWorks/Patina-Lite)** *(NEW)* | 1-click UV-seam-safe procedural Edge Wear, Corroded Rust, Frost & Verdigris (EEVEE Next & Cycles parity + 4K PBR Baker in Pro) | [Download v1.0.0](https://github.com/PolyForgeWorks/Patina-Lite/releases/latest) | [Patina Pro — $14.25 (`PATINA25`)](https://polyforgeworks.gumroad.com/l/patina-pro/PATINA25) |
-| **[Verdant Lite](https://github.com/PolyForgeWorks/Verdant-Lite)** | 1-click BVHTree surface-crawling 3D Ivy, Vines & Moss with Blender 5.3 Geometry Nodes live Growth & Wind | [Download v1.0.0](https://github.com/PolyForgeWorks/Verdant-Lite/releases/latest) | [Verdant Pro — $14.25 (`VERDANT25`)](https://polyforgeworks.gumroad.com/l/verdant-pro/VERDANT25) |
-| **[ToonForge Lite](https://github.com/PolyForgeWorks/ToonForge-Lite)** *(v1.1.0)* | Non-destructive Cel Anime & Ghibli shading, 1-click Fix Anime Face Shadows, VRoid-safe outlines & live Sun Dials | [Download v1.1.0](https://github.com/PolyForgeWorks/ToonForge-Lite/releases/latest) | [ToonForge Pro — $14.25 (`LITE2PRO25`)](https://polyforgeworks.gumroad.com/l/toonforge-pro/LITE2PRO25) |
-| **[DecalForge Lite](https://github.com/PolyForgeWorks/DecalForge-Lite)** | Infinite-resolution procedural hard-surface decals that conform seamlessly to curved meshes with custom normals | [Download v1.0.0](https://github.com/PolyForgeWorks/DecalForge-Lite/releases/latest) | [DecalForge Pro — $14.25 (`DECAL25`)](https://polyforgeworks.gumroad.com/l/decalforge-pro/DECAL25) |
-| **[GoboCraft Lite](https://github.com/PolyForgeWorks/GoboCraft-Lite)** | Procedural animated light gobos (Noir Venetian Blinds, Swaying Forest Leaves) for EEVEE Next & Cycles | [Download v1.0.0](https://github.com/PolyForgeWorks/GoboCraft-Lite/releases/latest) | [GoboCraft Pro — $14.25 (`GOBO25`)](https://polyforgeworks.gumroad.com/l/gobocraft-pro/GOBO25) |
-| **[CineLook 5 Lite](https://github.com/PolyForgeWorks/CineLook-5-Lite)** | Real-time GPU Viewport Compositor Kodak 2383 grading, anamorphic lens flares, halation & 35mm grain | [Download v1.0.0](https://github.com/PolyForgeWorks/CineLook-5-Lite/releases/latest) | [CineLook 5 Pro — $14.25 (`CINE25`)](https://polyforgeworks.gumroad.com/l/rhbkbk/CINE25) |
-| **[MeshShip Lite](https://github.com/PolyForgeWorks/MeshShip-Lite)** | 1-click game asset pre-flight checker & export sanitizer for Unreal Engine 5, Unity & Godot | [Download v1.0.0](https://github.com/PolyForgeWorks/MeshShip-Lite/releases/latest) | [MeshShip Pro — $9](https://polyforgeworks.gumroad.com/l/meshship-pro) |
+### Also Free & Open Source
+- **[SlotFlow](https://github.com/PolyForgeWorks/SlotFlow)** — Action Slot Manager & Transfer Tool for Blender 4.4 – 5.3+ Slotted Actions (Submitted to `extensions.blender.org`)
+- **[Blender 5.3 Add-on API Checker](https://polyforgeworks.github.io/blender-5-3-checker/)** & **[Extension Manifest Validator](https://polyforgeworks.github.io/manifest-builder/)** — Free client-side web tools for Blender developers.
 
----
-
-## Visual Preview
-
-![Patina Lite Before and After](https://raw.githubusercontent.com/PolyForgeWorks/Patina-Lite/main/images/patina_lite_cover_1280x720.png)
-
-> Try interactive drag-to-compare demos of all 6 flagships at **[polyforgeworks.github.io](https://polyforgeworks.github.io)**.
-
----
-
-## Support & Contact
-- Bug reports, feature ideas, or Blender 5.3+ pipeline questions: **`codesummer369@gmail.com`**
-- All Free Lite extensions are open-source under **`GPL-3.0-or-later`**.
+## Links & Support
+- **Website**: [polyforgeworks.github.io](https://polyforgeworks.github.io/)
+- **Storefront**: [Gumroad](https://polyforgeworks.gumroad.com/) | [itch.io](https://polyforgeworks.itch.io/) | [YouTube](https://www.youtube.com/@PolyForgeWorks)
+- **Support Email**: `codesummer369@gmail.com`
