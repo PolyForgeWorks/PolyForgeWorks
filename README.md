@@ -2,6 +2,9 @@
 
 Lightweight, procedural Blender 4.2 – 5.3+ extensions built for real-world EEVEE Next & Cycles workflows — zero gigabyte texture packs, zero subscriptions. Every flagship ships with a genuinely usable **free GPL-3.0 Lite edition** right here on GitHub.
 
+🎁 **Free 2027 Blender 5.3 Demo Scene**: [Solarpunk Eco-Brutalist Atrium (`.blend`, 100% Procedural, Royalty-Free)](https://github.com/PolyForgeWorks/Free-Blender-5-Studio-Scene/releases/latest) — *All 3 Studio Master Scenes (Atrium + Cozy Retro Studio + MK-IV Recon Drone) are included FREE with every Pro add-on!*
+
+
 **[Live Interactive Before/After Showcase & Free Blender 5.3 Web Tools -> polyforgeworks.github.io](https://polyforgeworks.github.io/)**
 
 ## All 6 Flagship Extensions (Now Unified at `v2.0.0`!)
